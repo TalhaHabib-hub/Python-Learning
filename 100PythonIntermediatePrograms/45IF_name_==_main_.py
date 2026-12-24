@@ -17,7 +17,7 @@ In this example, the main function contains the code that should be run when the
 
 '''
 def main():
-    import Talha  # Talha is a file
+    import clutter.Talha as Talha  # Talha is a file
     Talha.welcome()
 
 

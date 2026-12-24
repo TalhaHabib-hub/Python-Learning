@@ -71,6 +71,6 @@ In summary, the import statment in python allows Talha you to access the functio
 # from mymodule import welcome,Truey # this one will work
 # from mymodule import *  . 
 # import mymodule # this one is not working because at that time i have to write the name of the module and '.'
-import mymodule
+import clutter.mymodule as mymodule
 mymodule.welcome()
 print(mymodule.Truey)

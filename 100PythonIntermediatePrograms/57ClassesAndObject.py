@@ -31,6 +31,6 @@ class Person:
 p1= Person('Talha')
 p1.talk()
 
-import Talha57friend
+import clutter.Talha57friend as Talha57friend
 
 Talha57friend.largest_in_Tuple(3,254,4,32)
